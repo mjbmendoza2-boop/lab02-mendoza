@@ -1,0 +1,28 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+}
+
+.hero {
+    background-color: #e8f1ff;
+    color: #12345a;
+}
+
+.navbar-brand {
+    color: #55aaff !important;
+}
+
+.btn-primary {
+    background-color: #1769aa;
+    border-color: #1769aa;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
