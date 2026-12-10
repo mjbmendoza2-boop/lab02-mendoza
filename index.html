@@ -1,128 +1,309 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>PasaHero - Every Route, Within Reach</title>
+    <title>PasaHero | Every Route, Within Reach</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-
-            <a class="navbar-brand fw-bold" href="#">PasaHero</a>
+            <a class="navbar-brand fw-bold" href="index.html">Pasa<span>Hero</span></a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-
-            <a class="navbar-brand fw-bold" href="index.html">PasaHero</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-          <a class="navbar-brand fw-bold" href="index.html">PasaHero</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#routes">Routes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#routes">Transportation</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-nav" href="#planner">Plan Your Trip</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <header class="hero text-center py-5">
+    <header class="hero-section" id="home">
         <div class="container">
-            <h1 class="display-4 fw-bold">Every Route, Within Reach.</h1>
-            <p class="lead">Your everyday travel companion. Find easier and more affordable ways to get around Metro Manila.</p>
-            <a href="#routes" class="btn btn-primary btn-lg">Explore Routes</a>
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7">
+                    <span class="hero-label">YOUR EVERYDAY COMMUTE COMPANION</span>
+                    <h1>Every Route,<br><span>Within Reach.</span></h1>
+                    <p class="hero-description">Make your daily commute easier. Discover transportation options and plan your journeys around Metro Manila with PasaHero.</p>
+                    <a href="#planner" class="btn btn-primary-custom">Plan Your Journey <span>→</span></a>
+                    <a href="#about" class="btn btn-outline-custom">Discover PasaHero</a>
+                </div>
+                <div class="col-lg-5 mt-5 mt-lg-0">
+                    <div class="hero-card">
+                        <div class="hero-card-icon">✦</div>
+                        <p class="small-label">TRAVEL SMARTER</p>
+                        <h3>Your city.<br>Your routes.<br>Your journey.</h3>
+                        <div class="route-decoration">
+                            <span></span>
+                            <div></div>
+                            <span></span>
+                        </div>
+                        <p class="mb-0">Helping commuters find their way around Metro Manila.</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </header>
 
-    <main class="container my-5" id="about">
-        <h2 class="text-center mb-3">Welcome to PasaHero</h2>
-        <p class="text-center mb-5">Plan your daily commute with simple and accessible transportation information.</p>
-
-        <h3 class="mb-3" id="routes">Explore Transportation Options</h3>
-
-        <div class="row g-3">
-            <div class="col-12 col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">Jeepney Routes</h5>
-                        <p class="card-text">Discover jeepney routes and find convenient ways to reach your destination.</p>
-                        <a href="#" class="btn btn-primary">View Routes</a>
-                    </div>
+    <section class="stats-section">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-4">
+                    <h3>01</h3>
+                    <p>Plan your journey</p>
+                </div>
+                <div class="col-6 col-md-4">
+                    <h3>02</h3>
+                    <p>Explore transport options</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h3>03</h3>
+                    <p>Travel with confidence</p>
                 </div>
             </div>
-
-            <div class="col-12 col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">Train Routes</h5>
-                        <p class="card-text">Explore available train transportation options around Metro Manila.</p>
-                        <a href="#" class="btn btn-primary">View Routes</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-12 col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h5 class="card-title">Bus Routes</h5>
-                        <p class="card-text">Find bus transportation options for your everyday commute.</p>
-                        <a href="#" class="btn btn-primary">View Routes</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <section class="container my-5">
-        <h3 class="text-center mb-4">Transportation Guide</h3>
-
-        <div class="table-responsive">
-            <table class="table table-bordered table-striped table-hover">
-                <thead class="table-dark">
-                    <tr>
-                        <th>Transportation</th>
-                        <th>Best For</th>
-                        <th>Availability</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Jeepney</td>
-                        <td>Short city trips</td>
-                        <td>Daily</td>
-                    </tr>
-                    <tr>
-                        <td>Bus</td>
-                        <td>Longer city routes</td>
-                        <td>Daily</td>
-                    </tr>
-                    <tr>
-                        <td>LRT / MRT</td>
-                        <td>Faster city travel</td>
-                        <td>Daily</td>
-                    </tr>
-                    <tr>
-                        <td>UV Express</td>
-                        <td>Point-to-point travel</td>
-                        <td>Daily</td>
-                    </tr>
-                </tbody>
-            </table>
         </div>
     </section>
 
-    <footer class="bg-dark text-white text-center py-3">
-        <p class="mb-0">PasaHero Group | 2026</p>
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span>ABOUT PASAHERO</span>
+                <h2>Commuting made simpler.</h2>
+                <p>PasaHero helps make everyday travel more accessible by bringing transportation information into one place.</p>
+            </div>
+            <div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <div class="feature-icon">⌖</div>
+                        <h4>Easy Navigation</h4>
+                        <p>Explore transportation choices and find options for reaching your destination.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <div class="feature-icon">₱</div>
+                        <h4>Budget Friendly</h4>
+                        <p>Consider different transportation options when planning your daily commute.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <div class="feature-icon">↗</div>
+                        <h4>Convenient Travel</h4>
+                        <p>Find useful commuting information in one simple and accessible platform.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="transport-section section-padding" id="routes">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span>GET AROUND THE CITY</span>
+                <h2>Explore your options.</h2>
+                <p>Choose from different transportation options available around Metro Manila.</p>
+            </div>
+
+            <div class="row g-4 mt-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="transport-card">
+                        <div class="transport-icon">🚐</div>
+                        <h4>Jeepney</h4>
+                        <p>Explore jeepney transportation for everyday city trips.</p>
+                        <button class="btn btn-card choose-mode" type="button" data-mode="Jeepney">Choose Jeepney →</button>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="transport-card">
+                        <div class="transport-icon">🚆</div>
+                        <h4>LRT / MRT</h4>
+                        <p>Discover train options for traveling around the city.</p>
+                        <button class="btn btn-card choose-mode" type="button" data-mode="LRT / MRT">Choose Train →</button>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="transport-card">
+                        <div class="transport-icon">🚌</div>
+                        <h4>Bus</h4>
+                        <p>Find bus transportation options for your daily commute.</p>
+                        <button class="btn btn-card choose-mode" type="button" data-mode="Bus">Choose Bus →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="planner-section section-padding" id="planner">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="planner-card">
+                        <div class="section-heading text-center">
+                            <span>START YOUR JOURNEY</span>
+                            <h2>Where are you going?</h2>
+                            <p>Enter your trip details to try the PasaHero route planner demo.</p>
+                        </div>
+
+                        <form id="routeForm" class="mt-4">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="origin" class="form-label">Starting Point</label>
+                                    <select class="form-select" id="origin" required>
+                                        <option value="">Choose starting point</option>
+                                        <option>Taguig</option>
+                                        <option>Makati</option>
+                                        <option>Manila</option>
+                                        <option>Quezon City</option>
+                                        <option>Pasig</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="destination" class="form-label">Destination</label>
+                                    <select class="form-select" id="destination" required>
+                                        <option value="">Choose destination</option>
+                                        <option>Taguig</option>
+                                        <option>Makati</option>
+                                        <option>Manila</option>
+                                        <option>Quezon City</option>
+                                        <option>Pasig</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="transport" class="form-label">Preferred Transportation</label>
+                                    <select class="form-select" id="transport" required>
+                                        <option value="">Choose transportation</option>
+                                        <option>Any transportation</option>
+                                        <option>Jeepney</option>
+                                        <option>Bus</option>
+                                        <option>LRT / MRT</option>
+                                        <option>UV Express</option>
+                                        <option>Tricycle</option>
+                                        <option>Walking</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary-custom w-100">Find My Route →</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div id="routeResult" class="route-result mt-4" aria-live="polite"></div>
+                        <p class="demo-note">Prototype demonstration only. Live routes, fares, and schedules are not connected.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-heading text-center">
+                <span>TRANSPORTATION GUIDE</span>
+                <h2>Know your options.</h2>
+                <p>A simple overview of common transportation options.</p>
+            </div>
+            <div class="table-responsive mt-4">
+                <table class="table table-hover align-middle transport-table">
+                    <thead>
+                        <tr>
+                            <th>Transportation</th>
+                            <th>Best For</th>
+                            <th>Availability</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Jeepney</td>
+                            <td>Short city trips</td>
+                            <td>Varies by route</td>
+                        </tr>
+                        <tr>
+                            <td>Bus</td>
+                            <td>Longer city routes</td>
+                            <td>Varies by route</td>
+                        </tr>
+                        <tr>
+                            <td>LRT / MRT</td>
+                            <td>Train travel across the city</td>
+                            <td>Operating hours apply</td>
+                        </tr>
+                        <tr>
+                            <td>UV Express</td>
+                            <td>Point-to-point travel</td>
+                            <td>Varies by route</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <div>
+                <a class="footer-brand" href="index.html">PasaHero</a>
+                <p class="mb-0">Every Route, Within Reach.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <p class="mb-0">© 2026 PasaHero</p>
+        </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const routeForm = document.getElementById("routeForm");
+        const routeResult = document.getElementById("routeResult");
+        const transportSelect = document.getElementById("transport");
+
+        document.querySelectorAll(".choose-mode").forEach(button => {
+            button.addEventListener("click", () => {
+                transportSelect.value = button.dataset.mode;
+                document.getElementById("planner").scrollIntoView({ behavior: "smooth" });
+            });
+        });
+
+        routeForm.addEventListener("submit", event => {
+            event.preventDefault();
+
+            const origin = document.getElementById("origin").value;
+            const destination = document.getElementById("destination").value;
+            const transport = transportSelect.value;
+
+            if (origin === destination) {
+                routeResult.textContent = "Please choose two different locations.";
+                routeResult.classList.add("show-result");
+                return;
+            }
+
+            routeResult.innerHTML = `
+                <h5>Trip Details</h5>
+                <p><strong>From:</strong> ${origin}</p>
+                <p><strong>To:</strong> ${destination}</p>
+                <p><strong>Transportation:</strong> ${transport}</p>
+                <p>Your trip details have been received. This prototype does not yet provide live routes or fare estimates.</p>
+            `;
+
+            routeResult.classList.add("show-result");
+        });
+    </script>
+
 </body>
 </html>
